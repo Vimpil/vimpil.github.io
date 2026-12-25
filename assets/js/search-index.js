@@ -28,12 +28,12 @@ window.SEARCH_INDEX = [
  {
   "title": "About: 2017",
   "url": "/about/#2017",
-  "text": "site template creation Vimpil/Porosya_06_excersise site template creation Vimpil/Porosya_04_excersise-fixed 3d Modeling/Design Working with woods CNC Mill models, studying Chine modeling method for cheap jewelry cost and - 3d printing modeling methods for printing object sticks helpers."
+  "text": "site template creation Vimpil/Porosya_06_excersise site template creation Vimpil/Porosya_04_excersise-fixed 6 months working as content manager in WebElement company. My last project where I did test cases is www.atd-diesel.ru Working with YII2 webelement framework with it’s own CMS. Basic fronted study: HTML, CSS, JS, JQuery small one PHP code editing; 3d Modeling/Design Working with woods CNC Mill models, studying Chine modeling method for cheap jewelry cost and - 3d printing modeling methods for printing object sticks helpers."
  },
  {
   "title": "About: 2016",
   "url": "/about/#2016",
-  "text": "site template creation Vimpil/Porosya_03_excersise site template creation Vimpil/Porosya_02_excersise 6 months working as content manager in WebElement company. My last project where I did test cases is www.atd-diesel.ru Working with YII2 webelement framework with it’s own CMS. Basic fronted study: HTML, CSS, JS, JQuery small one PHP code editing;"
+  "text": "site template creation Vimpil/Porosya_03_excersise site template creation Vimpil/Porosya_02_excersise"
  },
  {
   "title": "About: 2012 - 2016",
