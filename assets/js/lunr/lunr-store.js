@@ -2,6 +2,6 @@ var store = [{
         "title": "My CV",
         "excerpt":" ","categories": ["Blog"],
         "tags": ["CV"],
-        "url": "http://localhost:4000/blog/my-cv/",
+        "url": "https://vimpil.github.io/blog/my-cv/",
         "teaser": null
       }]
