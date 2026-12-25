@@ -6,6 +6,16 @@ window.SEARCH_INDEX = [
   "text": "Certificate of completion, Solidity Zero to Hero Course, Codies Alert, April 26, 2024. Tag: Solidity"
  },
  {
+  "title": "Traveling in the Urbit Universe",
+  "url": "https://medium.com/@observer1/traveling-in-the-urbit-universe-ce455bf5947f",
+  "text": "Article on Observers, March 24, 2023. Urbit as another kind of internet: identity, computing and system design. Tag: Urbit"
+ },
+ {
+  "title": "Boring Apes’ Not Boring Games",
+  "url": "https://www.observers.com/boring-apes-not-boring-games/",
+  "text": "Article on Observers, February 27, 2023. Otherside and Dookey Dash by Yuga Labs: blockchain games, access through NFTs and game economies. Tag: Games"
+ },
+ {
   "title": "My CV",
   "url": "/blog/my-cv/",
   "text": "My CV is available on request. Tag: CV"
